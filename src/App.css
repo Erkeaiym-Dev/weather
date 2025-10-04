@@ -1,0 +1,7 @@
+.body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(226, 215, 226, 0.09);
+    height: 100vh;
+}
