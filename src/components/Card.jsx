@@ -10,7 +10,7 @@ const Card = () => {
     const { action, data } = useGetWeather();
 
     useEffect(() => {
-        action.getWeather("Osh");
+        action.getWeather("Bishkek");
     }, []);
 
     const handleInputChange = (e) =>{
